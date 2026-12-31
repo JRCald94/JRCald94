@@ -45,24 +45,11 @@ I specialize in turning operational needs into clear functional requirements, wo
 
 I design the editing tools, placement rules and QA cases for a tactical map editor. [See the editing palette, an import failure and the bridge test](https://github.com/JRCald94/map-forge-design#editing-at-height).
 
-### Combat assistant
+### [TTRPG Assistant](https://github.com/JRCald94/TTRPG-Assistant)
 
-I built a private, noncommercial pilot for my tabletop group using **Ánima**. The challenge is keeping a shared rules reference usable alongside our own house rules. The diagram summarizes the data organization I use in Google Sheets.
+[![TTRPG Assistant home screen with campaign, character, skill, equipment and homebrew navigation](https://raw.githubusercontent.com/JRCald94/TTRPG-Assistant/main/images/home.png)](https://github.com/JRCald94/TTRPG-Assistant)
 
-```mermaid
-flowchart TD
-  A["Combat assistant data"] --> B["Base records"]
-  A --> C["Lookup catalog"]
-  A --> D["Rules and QA"]
-  A --> E["House rules"]
-  B --> F["Table + key + JSON"]
-  C --> G["Category + key + JSON"]
-  D --> H["Parameter + value + unit"]
-```
-
-The catalog pairs a category and a key with a JSON record. This accommodates entries with different attributes in the same sheet. Separate parameter and house-rule sections make it easier to review which values belong to the system and which decisions belong to our group.
-
-**Integration scope.** Map Forge handles spatial editing. This pilot organizes rules data for play. The diagram describes the private workbook only. Player records, game tables and source files remain private.
+I built a Spanish-language companion for my tabletop group’s private Ánima sessions. The [case study](https://github.com/JRCald94/TTRPG-Assistant#how-i-organized-the-data) shows how I organized the interface and separated reference records, rule parameters and house rules in Google Sheets.
 
 ### Other projects
 
