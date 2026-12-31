@@ -39,7 +39,33 @@ I specialize in turning operational needs into clear functional requirements, wo
 
 ## Personal projects
 
-- **[Map Forge](https://github.com/JRCald94/map-forge-design)** — a tactical map editor project exploring procedural generation, reusable structures, visual editing, and structured map data.
+### [Map Forge](https://github.com/JRCald94/map-forge-design)
+
+[![Map Forge development screenshot showing a selection above layered stone, grass and water](https://raw.githubusercontent.com/JRCald94/map-forge-design/main/images/elevation.webp)](https://github.com/JRCald94/map-forge-design#editing-at-height)
+
+I design the editing tools, placement rules and QA cases for a tactical map editor. [See the editing palette, an import failure and the bridge test](https://github.com/JRCald94/map-forge-design#editing-at-height).
+
+### Combat assistant
+
+I built a private, noncommercial pilot for my tabletop group using **Ánima**. The challenge is keeping a shared rules reference usable alongside our own house rules. The diagram summarizes the data organization I use in Google Sheets.
+
+```mermaid
+flowchart TD
+  A["Combat assistant data"] --> B["Base records"]
+  A --> C["Lookup catalog"]
+  A --> D["Rules and QA"]
+  A --> E["House rules"]
+  B --> F["Table + key + JSON"]
+  C --> G["Category + key + JSON"]
+  D --> H["Parameter + value + unit"]
+```
+
+The catalog pairs a category and a key with a JSON record. This accommodates entries with different attributes in the same sheet. Separate parameter and house-rule sections make it easier to review which values belong to the system and which decisions belong to our group.
+
+**Integration scope.** Map Forge handles spatial editing. This pilot organizes rules data for play. The diagram describes the private workbook only. Player records, game tables and source files remain private.
+
+### Other projects
+
 - **[Brecha](https://github.com/JRCald94/brecha-system-design)** — a roleplaying system project focused on modular mechanics, rules design, and consistent system behavior.
 
 ## Professional portfolio
