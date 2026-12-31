@@ -8,7 +8,7 @@ Based in Costa Rica | [LinkedIn](https://www.linkedin.com/in/jean-ribai-calder%C
 
 I am a quality assurance and operations professional who designs practical digital solutions for business problems. My experience spans frontline operations, subject matter expertise, escalation management, quality assurance, and cross-functional process improvement.
 
-I specialize in turning operational needs into clear functional requirements, workflows, interfaces, and rules. I use generative AI to support technical implementation, then iterate on the resulting tools through functional testing and real-world feedback. My primary contribution is functional design and solution delivery rather than conventional, manual software engineering.
+I specialize in turning operational needs into clear functional requirements, workflows, interfaces, and rules. I use generative AI to support technical implementation, then iterate on the resulting tools through functional testing and real-world feedback. I oversee functional design, implementation requirements, and validation.
 
 ## Professional experience and impact
 
@@ -39,12 +39,13 @@ I specialize in turning operational needs into clear functional requirements, wo
 
 ## Personal projects
 
-My independent projects explore how structured rules, usability, and iterative design can turn complex systems into accessible tools.
+- **[Map Forge](https://github.com/JRCald94/map-forge-design)** — a tactical map editor project exploring procedural generation, reusable structures, visual editing, and structured map data.
+- **[Brecha](https://github.com/JRCald94/brecha-system-design)** — a roleplaying system project focused on modular mechanics, rules design, and consistent system behavior.
 
-- **Map Forge** — a tactical map editor project exploring procedural generation, reusable structures, visual editing, and structured map data.
-- **Brecha** — a roleplaying system project focused on modular mechanics, rules design, and consistent system behavior.
+## Professional portfolio
 
-This GitHub profile will serve as a portfolio for personal projects and independently built demonstrations as they become ready for publication. The projects above are described here as work in development, not as currently available public repositories.
+- **[Quality Evaluation Framework](https://github.com/JRCald94/quality-evaluation-framework)** — audit automation, quality analytics, performance portals and coaching.
+- **[Enterprise Workflow Automation](https://github.com/JRCald94/enterprise-workflow-automation)** — operational process design, progressive forms, notification workflows and escalation management.
 
 ## Professional development
 
@@ -54,8 +55,3 @@ This GitHub profile will serve as a portfolio for personal projects and independ
 - Switching, Routing, and Wireless Essentials (SRWE) — in progress
 - Spanish (native) · English (C1)
 
-## Portfolio and confidentiality
-
-I use this space to document my own functional designs, design decisions, testing approaches, and AI-assisted implementation methods. Professional experience is summarized at a high level; employer or client source code, internal documents, sensitive data, and proprietary assets are not part of this public portfolio.
-
-**Connect with me:** [LinkedIn](https://www.linkedin.com/in/jean-ribai-calder%C3%B3n/)
