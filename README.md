@@ -18,13 +18,43 @@ I specialize in turning operational needs into clear functional requirements, wo
 - **Workflow design:** simplified complex forms using progressive, conditional questions; designed role-specific tools and automated recurring data transfers to reduce manual work.
 - **Operational leadership:** experience in quality calibration, remediation follow-up, coaching and training. Also assumed day-to-day management of a 20-agent team for one month as an additional responsibility.
 
-## How I build solutions
+## Solution Design & Development Methodology
 
-1. **Understand the problem:** identify bottlenecks, user needs, operational risks, and the intended outcome.
-2. **Define the solution:** map the process, specify rules and edge cases, determine access restrictions, and design the user experience.
-3. **Prototype and implement:** use spreadsheets, workflow tools, and AI-assisted development to translate the functional design into a working solution.
-4. **Validate:** test expected and unexpected behaviors, review data handling, identify defects, and refine the implementation.
-5. **Scale responsibly:** account for maintenance, local requirements, dependencies, and the impact on existing processes.
+My approach has developed across multiple quality assurance, reporting and workflow automation projects. Each project has helped me refine how I identify problems, specify solutions, evaluate technology and validate results.
+
+| Stage | My approach |
+| --- | --- |
+| Diagnose | Observe the process, identify repetitive tasks and unnecessary inputs, and understand the user's needs. |
+| Design | Define decision logic, functional requirements, interface behavior and acceptance criteria. |
+| Evaluate feasibility | Compare available tools, prototype uncertain components and select an implementation approach based on evidence and practical constraints. |
+| Implement | Build workflows and spreadsheet logic independently; use AI-assisted development for interfaces and code where appropriate. |
+| Validate | Test behavior, compare results against the intended outcome and preserve a stable version before introducing changes. |
+| Improve and scale | Measure outcomes, investigate defects, incorporate user feedback and design for maintainability and future expansion. |
+
+~~~mermaid
+flowchart LR
+    A[Identify friction] --> B[Define requirements]
+    B --> C[Test feasibility]
+    C --> D[Implement]
+    D --> E[Validate]
+    E --> F[Measure and improve]
+    F --> B
+~~~
+
+### Independent and AI-assisted implementation
+
+I developed my skills through practical experimentation alongside my operational responsibilities. I independently build Slack workflows and spreadsheet logic. For HTML and other code-based interfaces, I use generative AI to implement my functional specifications.
+
+One lesson from iterative development was that uncontrolled code rewrites could introduce regressions. I adopted a workflow based on precise replacement instructions, reviewing differences and testing discrete changes while preserving the last stable version. This helped me develop greater confidence in reading and validating AI-generated code.
+
+### Design principles
+
+- **Usability:** reduce unnecessary interaction and cognitive load through purposeful interface design.
+- **Data quality and privacy:** account for validation, appropriate access and responsible data handling throughout the design process.
+- **Maintainability:** consider configurable components, dependencies and the ability of others to maintain a solution.
+- **Evidence-based improvement:** compare performance before and after implementation when reliable measurements are available.
+
+These principles describe my methodology across projects, including Turbo Forms and QA-focused tools. The professional case studies summarize selected outcomes without sharing employer code, internal procedures or confidential records.
 
 ## Tools and areas of expertise
 
